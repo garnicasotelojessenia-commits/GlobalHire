@@ -50,10 +50,9 @@ function mostrarUsuarios() {
              '<img src="img/personas1.jpg" class="card-img-top" style="height:180px; object-fit:cover;">' +
                 '<div class="card-body">' +
                     '<h5 class="card-title">' + usuario.firstName + '</h5>' +
-                    '<p><strong>Empresa:</strong> ' +  usuario.company + '</p>' +
+                    '<p><strong>Empresa:</strong> ' +  usuario.company.name + '</p>' +
                     '<p><strong>Usuario:</strong> ' + usuario.username +'</p>' +
                     '<p><strong>Correo:</strong> ' + usuario.email +'</p>' +
-                    '<p><strong>Ciudad:</strong> ' + usuario.address.city +'</p>' +
                     '<p><strong>País:</strong> ' +  usuario.address.country + '</p>' +
                 '</div>' +
             '</div>';
