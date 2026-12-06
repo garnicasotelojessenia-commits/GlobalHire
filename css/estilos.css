@@ -1,0 +1,97 @@
+
+
+body {
+    margin: 0;
+    font-family:Arial, Helvetica, sans-serif;
+    background-color: white;
+}
+
+
+/* BarraNavegacion */
+.navbar {
+    background-color: #0B132B;
+    padding: 20px;
+}
+
+.navbar-brand {
+    color: #5BC0BE;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+
+
+.nav-link {
+    color: white;
+    font-size: 17px;
+    margin-left: 15px;
+}
+
+
+/* bienvenida */
+
+.bienvenida {
+    background-color: #1C2541;
+    color: white;
+    padding: 50px;
+}
+
+.bienvenida h1 {
+    font-size: 35px;
+    font-weight: bold;
+    color: bisque;
+}
+.descripcion{
+    font-size: 25px;
+    font-weight:lighter
+
+}
+
+.bienvenida p {
+    font-size: 18px;
+}
+
+.titulo{
+    font-size: 20px;
+    font-weight:bolder;
+
+}
+
+
+.imagen-bienvenida {
+    width: 90%;
+}
+
+
+/* cards */
+
+
+.card{
+    border: 1px solid #3A506B;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+/* pie */
+
+footer {
+    background-color: #0B132B;
+    padding: 30px;
+    text-align: center;
+}
+
+.nombre-footer {
+    color: #5BC0BE;
+    font-size: 27px;
+}
+
+.redes {
+    margin-top: 10px;
+}
+
+.redes a {
+    color: white;
+    font-size: 25px;
+    margin: 10px;
+    text-decoration: none;
+}
