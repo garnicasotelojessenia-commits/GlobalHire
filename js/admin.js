@@ -3,7 +3,7 @@ var listaEmpleos = [];
 var sesionUsuario = null;
 
 window.onload = function(){
-    var datosUsuarios = localStorage.getItem("datosUsuario");
+    var datosUsuarios = localStorage.getItem("sesionUsuario");
     console.log(datosUsuarios);
 
     if(datosUsuarios == null){
